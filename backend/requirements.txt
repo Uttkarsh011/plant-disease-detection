@@ -1,0 +1,9 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+scikit-learn==1.10.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+h5py==3.16.0
+joblib==1.6.0
+pillow==13.0.0
